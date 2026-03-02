@@ -1,0 +1,12 @@
+SALES ANALYSIS SUMMARY REPORT
+==============================
+
+Total Revenue: 30859795
+Average Order Value: 61719.59
+Top Region: East
+Top Product: Headphones
+
+Business Insights:
+1. Focus marketing efforts on top-performing region.
+2. Increase stock for top-selling product.
+3. Analyze low-performing months for improvement.
